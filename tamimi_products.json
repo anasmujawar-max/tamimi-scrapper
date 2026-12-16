@@ -2,19 +2,13 @@
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Red Bell Pepper",
-    "price_sar": 7.98
-  },
-  {
-    "source": "grocery",
-    "brand": "Ksa",
     "name": "Green Pepper",
     "price_sar": 4.98
   },
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Bell Pepper Yellow",
+    "name": "Red Bell Pepper",
     "price_sar": 7.98
   },
   {
@@ -26,20 +20,26 @@
   {
     "source": "grocery",
     "brand": "Ksa",
+    "name": "Bell Pepper Yellow",
+    "price_sar": 7.98
+  },
+  {
+    "source": "grocery",
+    "brand": "Ksa",
     "name": "Tomato",
     "price_sar": 4.38
   },
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Hot Chili Green",
-    "price_sar": 1.99
+    "name": "Pure Harvest Tomatoes On Vine",
+    "price_sar": 2.74
   },
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Pure Harvest Tomatoes On Vine",
-    "price_sar": 2.74
+    "name": "Hot Chili Green",
+    "price_sar": 1.99
   },
   {
     "source": "grocery",
@@ -103,15 +103,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Harvest",
-    "name": "Coconut Water 100% Natural",
-    "price_sar": 19.95
-  },
-  {
-    "source": "grocery",
     "brand": "Al Jouf",
     "name": "Olive Oil",
     "price_sar": 21.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Harvest",
+    "name": "Coconut Water 100% Natural",
+    "price_sar": 19.95
   },
   {
     "source": "grocery",
@@ -133,27 +133,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Bragg",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 44.95
-  },
-  {
-    "source": "grocery",
     "brand": "Organic Larder",
     "name": "Organic Apple Cider Vinegar",
     "price_sar": 22.95
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Black Chia Seeds",
-    "price_sar": 29.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Sunblast",
-    "name": "Apple Banana And Strawberry",
-    "price_sar": 2.95
+    "brand": "Bragg",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 44.95
   },
   {
     "source": "grocery",
@@ -163,8 +151,32 @@
   },
   {
     "source": "grocery",
+    "brand": "Simply 7",
+    "name": "BBQ Quinoa Chips",
+    "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Organic Black Chia Seeds",
+    "price_sar": 29.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Diet Can",
+    "price_sar": 1.5
+  },
+  {
+    "source": "grocery",
     "brand": "Pepsi",
     "name": "Strawberries Cream Soda Zero Sugar",
+    "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Diet Can",
     "price_sar": 2.5
   },
   {
@@ -176,7 +188,7 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
+    "name": "Pepsi Max",
     "price_sar": 1.5
   },
   {
@@ -188,26 +200,8 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 2.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
     "name": "Minis Can",
     "price_sar": 2.0
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Pepsi Max",
-    "price_sar": 1.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Black Zero Sugar Can Extra Fizz",
-    "price_sar": 2.5
   },
   {
     "source": "grocery",
@@ -218,8 +212,20 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
+    "name": "Black Zero Sugar Can Extra Fizz",
+    "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
     "name": "Regular Can",
     "price_sar": 3.0
+  },
+  {
+    "source": "grocery",
+    "brand": "-",
+    "name": "10",
+    "price_sar": 85.99
   },
   {
     "source": "grocery",
@@ -250,11 +256,5 @@
     "brand": "Sadia",
     "name": "Whole Chicken",
     "price_sar": 17.5
-  },
-  {
-    "source": "snacks",
-    "brand": "-",
-    "name": "10",
-    "price_sar": 85.99
   }
 ]

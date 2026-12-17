@@ -55,9 +55,9 @@
   },
   {
     "source": "grocery",
-    "brand": "China",
-    "name": "Garlic Loose",
-    "price_sar": 3.74
+    "brand": "Spain",
+    "name": "Broccoli",
+    "price_sar": 7.48
   },
   {
     "source": "grocery",
@@ -103,27 +103,21 @@
   },
   {
     "source": "grocery",
-    "brand": "Al Jouf",
-    "name": "Olive Oil",
-    "price_sar": 21.95
-  },
-  {
-    "source": "grocery",
     "brand": "Harvest",
     "name": "Coconut Water 100% Natural",
     "price_sar": 19.95
   },
   {
     "source": "grocery",
-    "brand": "Kirkland Signature",
-    "name": "Coconut Water",
-    "price_sar": 8.95
+    "brand": "Al Jouf",
+    "name": "Olive Oil",
+    "price_sar": 21.95
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Extra Virgin Coconut Oil",
-    "price_sar": 42.95
+    "brand": "Kirkland Signature",
+    "name": "Coconut Water",
+    "price_sar": 8.95
   },
   {
     "source": "grocery",
@@ -134,13 +128,19 @@
   {
     "source": "grocery",
     "brand": "Organic Larder",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 22.95
+    "name": "Extra Virgin Coconut Oil",
+    "price_sar": 42.95
   },
   {
     "source": "grocery",
     "brand": "Simply 7",
     "name": "Lentil Chips With Sea Salt",
+    "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Simply 7",
+    "name": "BBQ Quinoa Chips",
     "price_sar": 15.95
   },
   {
@@ -151,9 +151,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Simply 7",
-    "name": "BBQ Quinoa Chips",
-    "price_sar": 15.95
+    "brand": "Organic Larder",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 22.95
   },
   {
     "source": "grocery",
@@ -164,14 +164,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 1.5
+    "name": "Strawberries Cream Soda Zero Sugar",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Strawberries Cream Soda Zero Sugar",
-    "price_sar": 2.5
+    "name": "Diet Can",
+    "price_sar": 1.5
   },
   {
     "source": "grocery",
@@ -219,7 +219,7 @@
     "source": "grocery",
     "brand": "Pepsi",
     "name": "Regular Can",
-    "price_sar": 3.0
+    "price_sar": 2.5
   },
   {
     "source": "grocery",

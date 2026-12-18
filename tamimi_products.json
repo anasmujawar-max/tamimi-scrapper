@@ -164,13 +164,13 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Strawberries Cream Soda Zero Sugar",
+    "name": "Cream Soda Zero Sugar",
     "price_sar": 2.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Cream Soda Zero Sugar",
+    "name": "Strawberries Cream Soda Zero Sugar",
     "price_sar": 2.5
   },
   {
@@ -178,12 +178,6 @@
     "brand": "Pepsi",
     "name": "Diet Can",
     "price_sar": 1.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Minis Can",
-    "price_sar": 2.0
   },
   {
     "source": "grocery",
@@ -194,20 +188,26 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
+    "name": "Minis Can",
+    "price_sar": 2.0
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
     "name": "Diet Can",
     "price_sar": 2.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Pepsi Max",
-    "price_sar": 1.5
+    "name": "Diet No Sugar",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet No Sugar",
-    "price_sar": 2.0
+    "name": "Pepsi Max",
+    "price_sar": 1.5
   },
   {
     "source": "grocery",
@@ -256,5 +256,11 @@
     "brand": "Sadia",
     "name": "Whole Chicken",
     "price_sar": 17.5
+  },
+  {
+    "source": "juice",
+    "brand": "Goody",
+    "name": "Light Meat Tuna In Sunflower Oil",
+    "price_sar": 9.95
   }
 ]

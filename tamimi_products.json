@@ -2,14 +2,14 @@
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Green Pepper",
-    "price_sar": 4.98
+    "name": "Red Bell Pepper",
+    "price_sar": 7.98
   },
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Red Bell Pepper",
-    "price_sar": 7.98
+    "name": "Green Pepper",
+    "price_sar": 4.98
   },
   {
     "source": "grocery",
@@ -32,14 +32,14 @@
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Pure Harvest Tomatoes On Vine",
-    "price_sar": 2.74
+    "name": "Hot Chili Green",
+    "price_sar": 1.99
   },
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Hot Chili Green",
-    "price_sar": 1.99
+    "name": "Pure Harvest Tomatoes On Vine",
+    "price_sar": 2.74
   },
   {
     "source": "grocery",
@@ -55,9 +55,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Spain",
-    "name": "Broccoli",
-    "price_sar": 7.48
+    "brand": "China",
+    "name": "Garlic Loose",
+    "price_sar": 3.74
   },
   {
     "source": "grocery",
@@ -116,20 +116,14 @@
   {
     "source": "grocery",
     "brand": "Kirkland Signature",
-    "name": "Coconut Water",
-    "price_sar": 8.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Kirkland Signature",
     "name": "Almond Milk",
     "price_sar": 16.95
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Extra Virgin Coconut Oil",
-    "price_sar": 42.95
+    "brand": "Kirkland Signature",
+    "name": "Coconut Water",
+    "price_sar": 8.95
   },
   {
     "source": "grocery",
@@ -139,21 +133,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Simply 7",
-    "name": "BBQ Quinoa Chips",
-    "price_sar": 15.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Bragg",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 44.95
-  },
-  {
-    "source": "grocery",
     "brand": "Organic Larder",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 22.95
+    "name": "Extra Virgin Coconut Oil",
+    "price_sar": 42.95
   },
   {
     "source": "grocery",
@@ -163,20 +145,26 @@
   },
   {
     "source": "grocery",
+    "brand": "Simply 7",
+    "name": "BBQ Quinoa Chips",
+    "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 22.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Simply 7",
+    "name": "Jalapeno Lentil Chips",
+    "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
     "brand": "Pepsi",
     "name": "Strawberries Cream Soda Zero Sugar",
-    "price_sar": 2.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 1.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Diet Can",
     "price_sar": 2.5
   },
   {
@@ -188,8 +176,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Pepsi Max",
+    "name": "Diet Can",
     "price_sar": 1.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Minis Can",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",
@@ -200,8 +194,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Minis Can",
-    "price_sar": 2.0
+    "name": "Diet Can",
+    "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Pepsi Max",
+    "price_sar": 1.5
   },
   {
     "source": "grocery",

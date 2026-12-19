@@ -2,14 +2,14 @@
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Red Bell Pepper",
-    "price_sar": 7.98
+    "name": "Green Pepper",
+    "price_sar": 4.98
   },
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Green Pepper",
-    "price_sar": 4.98
+    "name": "Red Bell Pepper",
+    "price_sar": 7.98
   },
   {
     "source": "grocery",
@@ -127,21 +127,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Simply 7",
-    "name": "Lentil Chips With Sea Salt",
-    "price_sar": 15.95
-  },
-  {
-    "source": "grocery",
     "brand": "Organic Larder",
     "name": "Extra Virgin Coconut Oil",
     "price_sar": 42.95
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Black Chia Seeds",
-    "price_sar": 29.95
+    "brand": "Simply 7",
+    "name": "Lentil Chips With Sea Salt",
+    "price_sar": 15.95
   },
   {
     "source": "grocery",
@@ -151,15 +145,21 @@
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 22.95
+    "brand": "Sunblast",
+    "name": "Apple Banana And Strawberry",
+    "price_sar": 2.95
   },
   {
     "source": "grocery",
     "brand": "Simply 7",
     "name": "Jalapeno Lentil Chips",
     "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 22.95
   },
   {
     "source": "grocery",
@@ -182,13 +182,13 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Zero Sugar",
+    "name": "Minis Can",
     "price_sar": 2.0
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Minis Can",
+    "name": "Zero Sugar",
     "price_sar": 2.0
   },
   {
@@ -196,12 +196,6 @@
     "brand": "Pepsi",
     "name": "Diet Can",
     "price_sar": 2.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Diet No Sugar",
-    "price_sar": 2.0
   },
   {
     "source": "grocery",
@@ -214,6 +208,12 @@
     "brand": "Pepsi",
     "name": "Black Zero Sugar Can Extra Fizz",
     "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Diet No Sugar",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",

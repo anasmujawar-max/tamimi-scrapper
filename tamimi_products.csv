@@ -1,6 +1,6 @@
 ﻿source,brand,name,price_sar
-grocery,Ksa,Red Bell Pepper,7.98
 grocery,Ksa,Green Pepper,4.98
+grocery,Ksa,Red Bell Pepper,7.98
 grocery,Ksa,Fresh cucumbers,3.25
 grocery,Ksa,Bell Pepper Yellow,7.98
 grocery,Ksa,Tomato,4.38
@@ -20,21 +20,21 @@ grocery,Harvest,Coconut Water 100% Natural,19.95
 grocery,Al Jouf,Olive Oil,21.95
 grocery,Kirkland Signature,Almond Milk,16.95
 grocery,Kirkland Signature,Coconut Water,8.95
-grocery,Simply 7,Lentil Chips With Sea Salt,15.95
 grocery,Organic Larder,Extra Virgin Coconut Oil,42.95
-grocery,Organic Larder,Organic Black Chia Seeds,29.95
+grocery,Simply 7,Lentil Chips With Sea Salt,15.95
 grocery,Simply 7,BBQ Quinoa Chips,15.95
-grocery,Organic Larder,Organic Apple Cider Vinegar,22.95
+grocery,Sunblast,Apple Banana And Strawberry,2.95
 grocery,Simply 7,Jalapeno Lentil Chips,15.95
+grocery,Organic Larder,Organic Apple Cider Vinegar,22.95
 grocery,Pepsi,Cream Soda Zero Sugar,2.5
 grocery,Pepsi,Strawberries Cream Soda Zero Sugar,2.5
 grocery,Pepsi,Diet Can,1.5
-grocery,Pepsi,Zero Sugar,2.0
 grocery,Pepsi,Minis Can,2.0
+grocery,Pepsi,Zero Sugar,2.0
 grocery,Pepsi,Diet Can,2.5
-grocery,Pepsi,Diet No Sugar,2.0
 grocery,Pepsi,Pepsi Max,1.5
 grocery,Pepsi,Black Zero Sugar Can Extra Fizz,2.5
+grocery,Pepsi,Diet No Sugar,2.0
 grocery,Pepsi,Regular Can,2.5
 grocery,-,10,85.99
 grocery,Kirkland Signature,Peanut Butter Pretzels,95.95

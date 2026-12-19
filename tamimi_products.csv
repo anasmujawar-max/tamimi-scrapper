@@ -12,10 +12,10 @@ grocery,China,Garlic Loose,3.74
 grocery,Perfetto,Pasta Nocciola No. 210,6.75
 grocery,Philippine,Banana,3.48
 grocery,Perfetto,Pasta Spaghetti No. 220,6.75
-grocery,Peru,Blueberry,12.95
 grocery,Ksa,Potato,2.98
+grocery,Peru,Blueberry,12.95
+grocery,Goody,Light Meat Tuna In Sunflower Oil,9.95
 grocery,Perfetto,Pasta Penne Lisce No. 211,6.75
-grocery,Australia,Carrots,5.48
 grocery,Harvest,Coconut Water 100% Natural,19.95
 grocery,Al Jouf,Olive Oil,21.95
 grocery,Kirkland Signature,Almond Milk,16.95
@@ -42,4 +42,3 @@ grocery,Al Kabeer,Shrimps Extra Large,61.75
 grocery,Albayt,Creamy Rice,41.25
 grocery,Sadia,Whole Chicken,17.95
 grocery,Sadia,Whole Chicken,17.5
-juice,Goody,Light Meat Tuna In Sunflower Oil,9.95

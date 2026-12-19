@@ -79,27 +79,27 @@
   },
   {
     "source": "grocery",
-    "brand": "Peru",
-    "name": "Blueberry",
-    "price_sar": 12.95
-  },
-  {
-    "source": "grocery",
     "brand": "Ksa",
     "name": "Potato",
     "price_sar": 2.98
   },
   {
     "source": "grocery",
-    "brand": "Perfetto",
-    "name": "Pasta Penne Lisce No. 211",
-    "price_sar": 6.75
+    "brand": "Peru",
+    "name": "Blueberry",
+    "price_sar": 12.95
   },
   {
     "source": "grocery",
-    "brand": "Australia",
-    "name": "Carrots",
-    "price_sar": 5.48
+    "brand": "Goody",
+    "name": "Light Meat Tuna In Sunflower Oil",
+    "price_sar": 9.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Perfetto",
+    "name": "Pasta Penne Lisce No. 211",
+    "price_sar": 6.75
   },
   {
     "source": "grocery",
@@ -256,11 +256,5 @@
     "brand": "Sadia",
     "name": "Whole Chicken",
     "price_sar": 17.5
-  },
-  {
-    "source": "juice",
-    "brand": "Goody",
-    "name": "Light Meat Tuna In Sunflower Oil",
-    "price_sar": 9.95
   }
 ]

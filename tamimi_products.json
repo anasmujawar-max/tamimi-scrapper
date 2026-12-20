@@ -182,13 +182,13 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Minis Can",
+    "name": "Zero Sugar",
     "price_sar": 2.0
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Zero Sugar",
+    "name": "Minis Can",
     "price_sar": 2.0
   },
   {
@@ -206,14 +206,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Black Zero Sugar Can Extra Fizz",
-    "price_sar": 2.5
+    "name": "Diet No Sugar",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet No Sugar",
-    "price_sar": 2.0
+    "name": "Black Zero Sugar Can Extra Fizz",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",

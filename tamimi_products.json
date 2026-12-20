@@ -67,15 +67,21 @@
   },
   {
     "source": "grocery",
+    "brand": "Perfetto",
+    "name": "Pasta Spaghetti No. 220",
+    "price_sar": 6.75
+  },
+  {
+    "source": "grocery",
     "brand": "Philippine",
     "name": "Banana",
     "price_sar": 3.48
   },
   {
     "source": "grocery",
-    "brand": "Perfetto",
-    "name": "Pasta Spaghetti No. 220",
-    "price_sar": 6.75
+    "brand": "Goody",
+    "name": "Light Meat Tuna In Sunflower Oil",
+    "price_sar": 9.95
   },
   {
     "source": "grocery",
@@ -92,14 +98,8 @@
   {
     "source": "grocery",
     "brand": "Goody",
-    "name": "Light Meat Tuna In Sunflower Oil",
+    "name": "Light Meat Tuna In Brine",
     "price_sar": 9.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Perfetto",
-    "name": "Pasta Penne Lisce No. 211",
-    "price_sar": 6.75
   },
   {
     "source": "grocery",
@@ -256,5 +256,41 @@
     "brand": "Sadia",
     "name": "Whole Chicken",
     "price_sar": 17.5
+  },
+  {
+    "source": "toothpaste",
+    "brand": "Mag Salt",
+    "name": "Organic Sea Salt",
+    "price_sar": 8.95
+  },
+  {
+    "source": "toothpaste",
+    "brand": "Alpro",
+    "name": "Barista Coconut Drink Vegan",
+    "price_sar": 22.95
+  },
+  {
+    "source": "toothpaste",
+    "brand": "Celsius",
+    "name": "Sparkling Peach Vibe Functional Ener…",
+    "price_sar": 13.95
+  },
+  {
+    "source": "toothpaste",
+    "brand": "Tamimi Markets Since 1979",
+    "name": "Saudi Organic Eggs",
+    "price_sar": 47.95
+  },
+  {
+    "source": "toothpaste",
+    "brand": "Nadec",
+    "name": "Organic Olive Oil",
+    "price_sar": 35.95
+  },
+  {
+    "source": "toothpaste",
+    "brand": "Tostitos",
+    "name": "Restaurant Chips Regular",
+    "price_sar": 39.95
   }
 ]

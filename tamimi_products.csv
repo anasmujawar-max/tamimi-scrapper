@@ -5,8 +5,8 @@ grocery,Ksa,Fresh cucumbers,3.25
 grocery,Ksa,Bell Pepper Yellow,7.98
 grocery,Ksa,Tomato,4.38
 grocery,Ksa,Hot Chili Green,1.99
-grocery,Ksa,Pure Harvest Tomatoes On Vine,2.74
 grocery,Onions Red,250g,1.74
+grocery,Ksa,Pure Harvest Tomatoes On Vine,2.74
 grocery,Ksa,Squash Zucchini,4.48
 grocery,China,Garlic Loose,3.74
 grocery,Perfetto,Pasta Nocciola No. 210,6.75
@@ -27,7 +27,7 @@ grocery,Simply 7,Lentil Chips With Sea Salt,15.95
 grocery,Simply 7,BBQ Quinoa Chips,15.95
 grocery,Sunblast,Apple Banana And Strawberry,2.95
 grocery,Simply 7,Jalapeno Lentil Chips,15.95
-grocery,Organic Larder,Organic Apple Cider Vinegar,22.95
+grocery,Organic Larder,Organic Black Chia Seeds,29.95
 grocery,Pepsi,Cream Soda Zero Sugar,2.5
 grocery,Pepsi,Strawberries Cream Soda Zero Sugar,2.5
 grocery,Pepsi,Diet Can,1.5
@@ -35,8 +35,8 @@ grocery,Pepsi,Zero Sugar,2.0
 grocery,Pepsi,Minis Can,2.0
 grocery,Pepsi,Diet Can,2.5
 grocery,Pepsi,Pepsi Max,1.5
-grocery,Pepsi,Diet No Sugar,2.0
 grocery,Pepsi,Black Zero Sugar Can Extra Fizz,2.5
+grocery,Pepsi,Diet No Sugar,2.0
 grocery,Pepsi,Regular Can,2.5
 grocery,-,10,85.99
 grocery,Kirkland Signature,Peanut Butter Pretzels,95.95

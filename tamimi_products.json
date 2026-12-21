@@ -37,15 +37,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Ksa",
-    "name": "Pure Harvest Tomatoes On Vine",
-    "price_sar": 2.74
-  },
-  {
-    "source": "grocery",
     "brand": "Onions Red",
     "name": "250g",
     "price_sar": 1.74
+  },
+  {
+    "source": "grocery",
+    "brand": "Ksa",
+    "name": "Pure Harvest Tomatoes On Vine",
+    "price_sar": 2.74
   },
   {
     "source": "grocery",
@@ -170,8 +170,8 @@
   {
     "source": "grocery",
     "brand": "Organic Larder",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 22.95
+    "name": "Organic Black Chia Seeds",
+    "price_sar": 29.95
   },
   {
     "source": "grocery",
@@ -218,14 +218,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet No Sugar",
-    "price_sar": 2.0
+    "name": "Black Zero Sugar Can Extra Fizz",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Black Zero Sugar Can Extra Fizz",
-    "price_sar": 2.5
+    "name": "Diet No Sugar",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",

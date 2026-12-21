@@ -256,41 +256,5 @@
     "brand": "Sadia",
     "name": "Whole Chicken",
     "price_sar": 17.5
-  },
-  {
-    "source": "toothpaste",
-    "brand": "Mag Salt",
-    "name": "Organic Sea Salt",
-    "price_sar": 8.95
-  },
-  {
-    "source": "toothpaste",
-    "brand": "Alpro",
-    "name": "Barista Coconut Drink Vegan",
-    "price_sar": 22.95
-  },
-  {
-    "source": "toothpaste",
-    "brand": "Celsius",
-    "name": "Sparkling Peach Vibe Functional Ener…",
-    "price_sar": 13.95
-  },
-  {
-    "source": "toothpaste",
-    "brand": "Tamimi Markets Since 1979",
-    "name": "Saudi Organic Eggs",
-    "price_sar": 47.95
-  },
-  {
-    "source": "toothpaste",
-    "brand": "Nadec",
-    "name": "Organic Olive Oil",
-    "price_sar": 35.95
-  },
-  {
-    "source": "toothpaste",
-    "brand": "Tostitos",
-    "name": "Restaurant Chips Regular",
-    "price_sar": 39.95
   }
 ]

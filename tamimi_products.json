@@ -223,6 +223,12 @@
   },
   {
     "source": "grocery",
+    "brand": "-",
+    "name": "10",
+    "price_sar": 85.99
+  },
+  {
+    "source": "grocery",
     "brand": "Kirkland Signature",
     "name": "Peanut Butter Pretzels",
     "price_sar": 95.95
@@ -250,11 +256,5 @@
     "brand": "Sadia",
     "name": "Whole Chicken",
     "price_sar": 17.5
-  },
-  {
-    "source": "chocolate",
-    "brand": "-",
-    "name": "10",
-    "price_sar": 85.99
   }
 ]

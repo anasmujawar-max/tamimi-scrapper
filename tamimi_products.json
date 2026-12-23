@@ -145,12 +145,6 @@
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Extra Virgin Coconut Oil",
-    "price_sar": 42.95
-  },
-  {
-    "source": "grocery",
     "brand": "Simply 7",
     "name": "BBQ Quinoa Chips",
     "price_sar": 15.95
@@ -160,6 +154,12 @@
     "brand": "Simply 7",
     "name": "Lentil Chips With Sea Salt",
     "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Extra Virgin Coconut Oil",
+    "price_sar": 42.95
   },
   {
     "source": "grocery",
@@ -175,9 +175,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Simply 7",
-    "name": "Jalapeno Lentil Chips",
-    "price_sar": 15.95
+    "brand": "Organic Larder",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 22.95
   },
   {
     "source": "grocery",
@@ -206,25 +206,25 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Minis Can",
-    "price_sar": 2.0
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
     "name": "Pepsi Max",
     "price_sar": 1.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Black Zero Sugar Can Extra Fizz",
+    "name": "Diet Can",
     "price_sar": 2.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
+    "name": "Minis Can",
+    "price_sar": 2.0
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Black Zero Sugar Can Extra Fizz",
     "price_sar": 2.5
   },
   {

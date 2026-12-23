@@ -79,27 +79,45 @@
   },
   {
     "source": "grocery",
-    "brand": "Philippine",
-    "name": "Banana",
-    "price_sar": 3.48
-  },
-  {
-    "source": "grocery",
-    "brand": "Ksa",
-    "name": "Potato",
-    "price_sar": 3.48
-  },
-  {
-    "source": "grocery",
-    "brand": "Peru",
-    "name": "Blueberry",
-    "price_sar": 12.95
-  },
-  {
-    "source": "grocery",
     "brand": "Goody",
     "name": "Light Meat Tuna In Brine",
     "price_sar": 9.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Perfetto",
+    "name": "Pasta Penne Lisce No. 211",
+    "price_sar": 6.75
+  },
+  {
+    "source": "grocery",
+    "brand": "Egypt",
+    "name": "Sweet Potatoes Medium Size",
+    "price_sar": 4.48
+  },
+  {
+    "source": "grocery",
+    "brand": "Al Watania",
+    "name": "Eggs Large",
+    "price_sar": 22.5
+  },
+  {
+    "source": "grocery",
+    "brand": "South Africa",
+    "name": "Orange Valencia",
+    "price_sar": 4.98
+  },
+  {
+    "source": "grocery",
+    "brand": "Al Youm",
+    "name": "Chicken Breast Fillet",
+    "price_sar": 23.75
+  },
+  {
+    "source": "grocery",
+    "brand": "Tamimi Markets Since 1979",
+    "name": "Mineral Bottled Water",
+    "price_sar": 19.95
   },
   {
     "source": "grocery",
@@ -235,26 +253,26 @@
   },
   {
     "source": "grocery",
+    "brand": "Doux",
+    "name": "Frozen Chicken",
+    "price_sar": 22.95
+  },
+  {
+    "source": "grocery",
     "brand": "Al Kabeer",
     "name": "Shrimps Extra Large",
     "price_sar": 61.75
   },
   {
     "source": "grocery",
+    "brand": "Doux",
+    "name": "Frozen Chicken",
+    "price_sar": 21.5
+  },
+  {
+    "source": "grocery",
     "brand": "Albayt",
     "name": "Creamy Rice",
     "price_sar": 41.25
-  },
-  {
-    "source": "grocery",
-    "brand": "Sadia",
-    "name": "Whole Chicken",
-    "price_sar": 17.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Sadia",
-    "name": "Whole Chicken",
-    "price_sar": 17.5
   }
 ]

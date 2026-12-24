@@ -91,15 +91,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Egypt",
-    "name": "Sweet Potatoes Medium Size",
-    "price_sar": 4.48
-  },
-  {
-    "source": "grocery",
     "brand": "Al Watania",
     "name": "Eggs Large",
     "price_sar": 22.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Egypt",
+    "name": "Sweet Potatoes Medium Size",
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
@@ -115,9 +115,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Tamimi Markets Since 1979",
-    "name": "Mineral Bottled Water",
-    "price_sar": 19.95
+    "brand": "Goody",
+    "name": "Light Meat Tuna With Chilli",
+    "price_sar": 9.95
   },
   {
     "source": "grocery",

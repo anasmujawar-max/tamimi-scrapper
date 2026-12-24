@@ -26,14 +26,14 @@
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Tomato",
-    "price_sar": 4.48
+    "name": "Hot Chili Green",
+    "price_sar": 1.99
   },
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Hot Chili Green",
-    "price_sar": 1.99
+    "name": "Tomato",
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
@@ -163,15 +163,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Black Chia Seeds",
-    "price_sar": 29.95
-  },
-  {
-    "source": "grocery",
     "brand": "Bragg",
     "name": "Organic Apple Cider Vinegar",
     "price_sar": 44.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Organic Black Chia Seeds",
+    "price_sar": 29.95
   },
   {
     "source": "grocery",
@@ -212,6 +212,12 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
+    "name": "Black Zero Sugar Can Extra Fizz",
+    "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
     "name": "Diet Can",
     "price_sar": 2.5
   },
@@ -220,12 +226,6 @@
     "brand": "Pepsi",
     "name": "Minis Can",
     "price_sar": 2.0
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Black Zero Sugar Can Extra Fizz",
-    "price_sar": 2.5
   },
   {
     "source": "grocery",

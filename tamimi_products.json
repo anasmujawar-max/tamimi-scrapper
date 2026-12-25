@@ -91,15 +91,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Al Watania",
-    "name": "Eggs Large",
-    "price_sar": 22.5
-  },
-  {
-    "source": "grocery",
     "brand": "Egypt",
     "name": "Sweet Potatoes Medium Size",
     "price_sar": 4.48
+  },
+  {
+    "source": "grocery",
+    "brand": "Al Watania",
+    "name": "Eggs Large",
+    "price_sar": 22.5
   },
   {
     "source": "grocery",
@@ -109,15 +109,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Al Youm",
-    "name": "Chicken Breast Fillet",
-    "price_sar": 23.75
+    "brand": "Lurpak",
+    "name": "Unsalted Butter",
+    "price_sar": 9.5
   },
   {
     "source": "grocery",
-    "brand": "Goody",
-    "name": "Light Meat Tuna With Chilli",
-    "price_sar": 9.95
+    "brand": "Egypt",
+    "name": "Strawberry",
+    "price_sar": 6.95
   },
   {
     "source": "grocery",

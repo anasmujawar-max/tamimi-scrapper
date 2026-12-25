@@ -145,8 +145,32 @@
   },
   {
     "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Extra Virgin Coconut Oil",
+    "price_sar": 42.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 22.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Organic Black Chia Seeds",
+    "price_sar": 29.95
+  },
+  {
+    "source": "grocery",
     "brand": "Simply 7",
     "name": "BBQ Quinoa Chips",
+    "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Simply 7",
+    "name": "Jalapeno Lentil Chips",
     "price_sar": 15.95
   },
   {
@@ -157,33 +181,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Extra Virgin Coconut Oil",
-    "price_sar": 42.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Bragg",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 44.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Black Chia Seeds",
-    "price_sar": 29.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 22.95
-  },
-  {
-    "source": "grocery",
     "brand": "Pepsi",
-    "name": "Cream Soda Zero Sugar",
-    "price_sar": 2.5
+    "name": "Diet Can",
+    "price_sar": 1.5
   },
   {
     "source": "grocery",
@@ -194,14 +194,20 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 1.5
+    "name": "Cream Soda Zero Sugar",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
     "name": "Zero Sugar",
     "price_sar": 2.0
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Diet Can",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
@@ -218,8 +224,8 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 2.5
+    "name": "Diet No Sugar",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",
@@ -230,14 +236,8 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet No Sugar",
-    "price_sar": 2.0
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
     "name": "Regular Can",
-    "price_sar": 2.5
+    "price_sar": 3.0
   },
   {
     "source": "grocery",

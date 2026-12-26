@@ -91,9 +91,21 @@
   },
   {
     "source": "grocery",
+    "brand": "Lurpak",
+    "name": "Unsalted Butter",
+    "price_sar": 9.5
+  },
+  {
+    "source": "grocery",
     "brand": "Egypt",
     "name": "Sweet Potatoes Medium Size",
     "price_sar": 4.48
+  },
+  {
+    "source": "grocery",
+    "brand": "Egypt",
+    "name": "Strawberry",
+    "price_sar": 6.95
   },
   {
     "source": "grocery",
@@ -106,18 +118,6 @@
     "brand": "South Africa",
     "name": "Orange Valencia",
     "price_sar": 4.98
-  },
-  {
-    "source": "grocery",
-    "brand": "Lurpak",
-    "name": "Unsalted Butter",
-    "price_sar": 9.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Egypt",
-    "name": "Strawberry",
-    "price_sar": 6.95
   },
   {
     "source": "grocery",
@@ -134,14 +134,14 @@
   {
     "source": "grocery",
     "brand": "Kirkland Signature",
-    "name": "Almond Milk",
-    "price_sar": 16.95
+    "name": "Coconut Water",
+    "price_sar": 8.95
   },
   {
     "source": "grocery",
     "brand": "Kirkland Signature",
-    "name": "Coconut Water",
-    "price_sar": 8.95
+    "name": "Almond Milk",
+    "price_sar": 16.95
   },
   {
     "source": "grocery",
@@ -157,14 +157,8 @@
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Black Chia Seeds",
-    "price_sar": 29.95
-  },
-  {
-    "source": "grocery",
     "brand": "Simply 7",
-    "name": "Jalapeno Lentil Chips",
+    "name": "BBQ Quinoa Chips",
     "price_sar": 15.95
   },
   {
@@ -175,21 +169,27 @@
   },
   {
     "source": "grocery",
-    "brand": "Bragg",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 44.95
+    "brand": "Simply 7",
+    "name": "Jalapeno Lentil Chips",
+    "price_sar": 15.95
   },
   {
     "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 1.5
+    "brand": "Organic Larder",
+    "name": "Organic Black Chia Seeds",
+    "price_sar": 29.95
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
     "name": "Strawberries Cream Soda Zero Sugar",
     "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Diet Can",
+    "price_sar": 1.5
   },
   {
     "source": "grocery",
@@ -206,12 +206,6 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 2.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
     "name": "Pepsi Max",
     "price_sar": 1.5
   },
@@ -220,6 +214,12 @@
     "brand": "Pepsi",
     "name": "Diet No Sugar",
     "price_sar": 2.0
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Diet Can",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
@@ -237,7 +237,7 @@
     "source": "grocery",
     "brand": "Pepsi",
     "name": "Regular Can",
-    "price_sar": 3.0
+    "price_sar": 2.5
   },
   {
     "source": "grocery",

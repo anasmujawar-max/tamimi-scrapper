@@ -121,15 +121,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Al Jouf",
-    "name": "Olive Oil",
-    "price_sar": 21.95
-  },
-  {
-    "source": "grocery",
     "brand": "Harvest",
     "name": "Coconut Water 100% Natural",
     "price_sar": 19.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Al Jouf",
+    "name": "Olive Oil",
+    "price_sar": 21.95
   },
   {
     "source": "grocery",
@@ -164,12 +164,6 @@
   {
     "source": "grocery",
     "brand": "Simply 7",
-    "name": "BBQ Quinoa Chips",
-    "price_sar": 15.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Simply 7",
     "name": "Jalapeno Lentil Chips",
     "price_sar": 15.95
   },
@@ -178,6 +172,12 @@
     "brand": "Simply 7",
     "name": "Lentil Chips With Sea Salt",
     "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Bragg",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 44.95
   },
   {
     "source": "grocery",
@@ -218,14 +218,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Black Zero Sugar Can Extra Fizz",
-    "price_sar": 2.5
+    "name": "Diet No Sugar",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet No Sugar",
-    "price_sar": 2.0
+    "name": "Black Zero Sugar Can Extra Fizz",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
@@ -238,12 +238,6 @@
     "brand": "Pepsi",
     "name": "Regular Can",
     "price_sar": 3.0
-  },
-  {
-    "source": "grocery",
-    "brand": "-",
-    "name": "10",
-    "price_sar": 85.99
   },
   {
     "source": "grocery",
@@ -274,5 +268,11 @@
     "brand": "Almarai",
     "name": "Pure Butter Ghee",
     "price_sar": 62.5
+  },
+  {
+    "source": "biscuits",
+    "brand": "-",
+    "name": "10",
+    "price_sar": 85.99
   }
 ]

@@ -26,14 +26,14 @@
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Hot Chili Green",
-    "price_sar": 1.99
+    "name": "Tomato",
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Tomato",
-    "price_sar": 4.48
+    "name": "Hot Chili Green",
+    "price_sar": 1.99
   },
   {
     "source": "grocery",
@@ -127,15 +127,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Al Jouf",
-    "name": "Olive Oil",
-    "price_sar": 21.95
-  },
-  {
-    "source": "grocery",
     "brand": "Kirkland Signature",
     "name": "Coconut Water",
     "price_sar": 8.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Al Jouf",
+    "name": "Olive Oil",
+    "price_sar": 21.95
   },
   {
     "source": "grocery",
@@ -151,15 +151,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 22.95
-  },
-  {
-    "source": "grocery",
     "brand": "Simply 7",
     "name": "BBQ Quinoa Chips",
     "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 22.95
   },
   {
     "source": "grocery",
@@ -206,6 +206,12 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
+    "name": "Black Zero Sugar Can Extra Fizz",
+    "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
     "name": "Pepsi Max",
     "price_sar": 1.5
   },
@@ -219,12 +225,6 @@
     "source": "grocery",
     "brand": "Pepsi",
     "name": "Diet Can",
-    "price_sar": 2.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Black Zero Sugar Can Extra Fizz",
     "price_sar": 2.5
   },
   {

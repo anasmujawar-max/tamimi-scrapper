@@ -26,14 +26,14 @@
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Tomato",
-    "price_sar": 4.48
+    "name": "Hot Chili Green",
+    "price_sar": 1.99
   },
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Hot Chili Green",
-    "price_sar": 1.99
+    "name": "Tomato",
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
@@ -98,20 +98,8 @@
   {
     "source": "grocery",
     "brand": "Egypt",
-    "name": "Sweet Potatoes Medium Size",
-    "price_sar": 4.48
-  },
-  {
-    "source": "grocery",
-    "brand": "Egypt",
     "name": "Strawberry",
     "price_sar": 6.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Al Watania",
-    "name": "Eggs Large",
-    "price_sar": 22.5
   },
   {
     "source": "grocery",
@@ -121,15 +109,21 @@
   },
   {
     "source": "grocery",
-    "brand": "Harvest",
-    "name": "Coconut Water 100% Natural",
-    "price_sar": 19.95
+    "brand": "Egypt",
+    "name": "Sweet Potatoes Medium Size",
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
-    "brand": "Kirkland Signature",
-    "name": "Coconut Water",
-    "price_sar": 8.95
+    "brand": "Al Watania",
+    "name": "Eggs Large",
+    "price_sar": 22.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Harvest",
+    "name": "Coconut Water 100% Natural",
+    "price_sar": 19.95
   },
   {
     "source": "grocery",
@@ -140,8 +134,20 @@
   {
     "source": "grocery",
     "brand": "Kirkland Signature",
+    "name": "Coconut Water",
+    "price_sar": 8.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Kirkland Signature",
     "name": "Almond Milk",
     "price_sar": 16.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Organic Larder",
+    "name": "Organic Black Chia Seeds",
+    "price_sar": 29.95
   },
   {
     "source": "grocery",
@@ -169,21 +175,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Simply 7",
-    "name": "Jalapeno Lentil Chips",
-    "price_sar": 15.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Black Chia Seeds",
-    "price_sar": 29.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Strawberries Cream Soda Zero Sugar",
-    "price_sar": 2.5
+    "brand": "Bragg",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 44.95
   },
   {
     "source": "grocery",
@@ -194,26 +188,26 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Cream Soda Zero Sugar",
-    "price_sar": 2.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
     "name": "Zero Sugar",
     "price_sar": 2.0
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Black Zero Sugar Can Extra Fizz",
+    "name": "Strawberries Cream Soda Zero Sugar",
     "price_sar": 2.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Pepsi Max",
-    "price_sar": 1.5
+    "name": "Cream Soda Zero Sugar",
+    "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Black Zero Sugar Can Extra Fizz",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
@@ -230,14 +224,20 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Minis Can",
-    "price_sar": 2.0
+    "name": "Pepsi Max",
+    "price_sar": 1.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
     "name": "Regular Can",
     "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Minis Can",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",

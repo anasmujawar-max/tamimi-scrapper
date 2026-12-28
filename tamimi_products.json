@@ -151,12 +151,6 @@
   },
   {
     "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Extra Virgin Coconut Oil",
-    "price_sar": 42.95
-  },
-  {
-    "source": "grocery",
     "brand": "Simply 7",
     "name": "BBQ Quinoa Chips",
     "price_sar": 15.95
@@ -178,6 +172,12 @@
     "brand": "Bragg",
     "name": "Organic Apple Cider Vinegar",
     "price_sar": 44.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Sunblast",
+    "name": "Apple Banana And Strawberry",
+    "price_sar": 2.95
   },
   {
     "source": "grocery",

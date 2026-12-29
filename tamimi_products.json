@@ -262,5 +262,11 @@
     "brand": "Almarai",
     "name": "Pure Butter Ghee",
     "price_sar": 62.5
+  },
+  {
+    "source": "toothpaste",
+    "brand": "Ksa",
+    "name": "Pure Harvest Tomatoes On Vine",
+    "price_sar": 2.99
   }
 ]

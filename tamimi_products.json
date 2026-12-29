@@ -3,7 +3,7 @@
     "source": "grocery",
     "brand": "Ksa",
     "name": "Green Pepper",
-    "price_sar": 3.98
+    "price_sar": 4.25
   },
   {
     "source": "grocery",
@@ -45,7 +45,7 @@
     "source": "grocery",
     "brand": "Ksa",
     "name": "Pure Harvest Tomatoes On Vine",
-    "price_sar": 2.74
+    "price_sar": 2.99
   },
   {
     "source": "grocery",
@@ -55,9 +55,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Spain",
-    "name": "Broccoli",
-    "price_sar": 9.98
+    "brand": "Egypt",
+    "name": "Sweet Potatoes Medium Size",
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
@@ -140,6 +140,12 @@
   {
     "source": "grocery",
     "brand": "Simply 7",
+    "name": "Lentil Chips With Sea Salt",
+    "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Simply 7",
     "name": "BBQ Quinoa Chips",
     "price_sar": 15.95
   },
@@ -148,12 +154,6 @@
     "brand": "Organic Larder",
     "name": "Organic Apple Cider Vinegar",
     "price_sar": 22.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Simply 7",
-    "name": "Lentil Chips With Sea Salt",
-    "price_sar": 15.95
   },
   {
     "source": "grocery",
@@ -262,11 +262,5 @@
     "brand": "Almarai",
     "name": "Pure Butter Ghee",
     "price_sar": 62.5
-  },
-  {
-    "source": "toothpaste",
-    "brand": "Ksa",
-    "name": "Pure Harvest Tomatoes On Vine",
-    "price_sar": 2.99
   }
 ]

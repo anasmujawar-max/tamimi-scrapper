@@ -1,14 +1,14 @@
 ﻿source,brand,name,price_sar
-grocery,Ksa,Green Pepper,3.98
+grocery,Ksa,Green Pepper,4.25
 grocery,Ksa,Red Bell Pepper,7.98
 grocery,Ksa,Fresh cucumbers,4.48
 grocery,Ksa,Bell Pepper Yellow,7.98
 grocery,Ksa,Hot Chili Green,1.99
 grocery,Ksa,Tomato,4.98
 grocery,Onions Red,250g,1.74
-grocery,Ksa,Pure Harvest Tomatoes On Vine,2.74
+grocery,Ksa,Pure Harvest Tomatoes On Vine,2.99
 grocery,Ksa,Squash Zucchini,3.98
-grocery,Spain,Broccoli,9.98
+grocery,Egypt,Sweet Potatoes Medium Size,4.48
 grocery,Perfetto,Pasta Nocciola No. 210,6.75
 grocery,Goody,Light Meat Tuna In Sunflower Oil,9.95
 grocery,Perfetto,Pasta Spaghetti No. 220,6.75
@@ -22,9 +22,9 @@ grocery,Al Jouf,Olive Oil,21.95
 grocery,Kirkland Signature,Coconut Water,8.95
 grocery,Kirkland Signature,Almond Milk,16.95
 grocery,Organic Larder,Organic Black Chia Seeds,29.95
+grocery,Simply 7,Lentil Chips With Sea Salt,15.95
 grocery,Simply 7,BBQ Quinoa Chips,15.95
 grocery,Organic Larder,Organic Apple Cider Vinegar,22.95
-grocery,Simply 7,Lentil Chips With Sea Salt,15.95
 grocery,Bragg,Organic Apple Cider Vinegar,44.95
 grocery,Sunblast,Apple Banana And Strawberry,2.95
 grocery,Pepsi,Diet Can,1.5
@@ -43,4 +43,3 @@ grocery,Doux,Frozen Chicken,22.95
 grocery,Al Kabeer,Shrimps Extra Large,61.75
 grocery,Doux,Frozen Chicken,21.5
 grocery,Almarai,Pure Butter Ghee,62.5
-toothpaste,Ksa,Pure Harvest Tomatoes On Vine,2.99

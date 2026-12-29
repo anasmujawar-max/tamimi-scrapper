@@ -61,21 +61,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Perfetto",
-    "name": "Pasta Nocciola No. 210",
-    "price_sar": 6.75
-  },
-  {
-    "source": "grocery",
     "brand": "Goody",
     "name": "Light Meat Tuna In Sunflower Oil",
     "price_sar": 9.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Perfetto",
-    "name": "Pasta Spaghetti No. 220",
-    "price_sar": 6.75
   },
   {
     "source": "grocery",
@@ -97,9 +85,21 @@
   },
   {
     "source": "grocery",
-    "brand": "Perfetto",
-    "name": "Pasta Penne Lisce No. 211",
-    "price_sar": 6.75
+    "brand": "Lurpak",
+    "name": "Unsalted Butter",
+    "price_sar": 9.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Egypt",
+    "name": "Strawberry",
+    "price_sar": 6.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Australia",
+    "name": "Carrots",
+    "price_sar": 5.48
   },
   {
     "source": "grocery",
@@ -109,15 +109,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Harvest",
-    "name": "Coconut Water 100% Natural",
-    "price_sar": 19.95
-  },
-  {
-    "source": "grocery",
     "brand": "Al Jouf",
     "name": "Olive Oil",
     "price_sar": 21.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Harvest",
+    "name": "Coconut Water 100% Natural",
+    "price_sar": 19.95
   },
   {
     "source": "grocery",
@@ -139,8 +139,14 @@
   },
   {
     "source": "grocery",
+    "brand": "Bragg",
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 44.95
+  },
+  {
+    "source": "grocery",
     "brand": "Simply 7",
-    "name": "Lentil Chips With Sea Salt",
+    "name": "Jalapeno Lentil Chips",
     "price_sar": 15.95
   },
   {
@@ -151,27 +157,15 @@
   },
   {
     "source": "grocery",
+    "brand": "Simply 7",
+    "name": "Lentil Chips With Sea Salt",
+    "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
     "brand": "Organic Larder",
     "name": "Organic Apple Cider Vinegar",
     "price_sar": 22.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Bragg",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 44.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Sunblast",
-    "name": "Apple Banana And Strawberry",
-    "price_sar": 2.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 1.5
   },
   {
     "source": "grocery",
@@ -188,13 +182,19 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Cream Soda Zero Sugar",
-    "price_sar": 2.5
+    "name": "Diet Can",
+    "price_sar": 1.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
     "name": "Black Zero Sugar Can Extra Fizz",
+    "price_sar": 2.5
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
+    "name": "Cream Soda Zero Sugar",
     "price_sar": 2.5
   },
   {
@@ -212,6 +212,12 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
+    "name": "Minis Can",
+    "price_sar": 2.0
+  },
+  {
+    "source": "grocery",
+    "brand": "Pepsi",
     "name": "Pepsi Max",
     "price_sar": 1.5
   },
@@ -220,12 +226,6 @@
     "brand": "Pepsi",
     "name": "Regular Can",
     "price_sar": 2.5
-  },
-  {
-    "source": "grocery",
-    "brand": "Pepsi",
-    "name": "Minis Can",
-    "price_sar": 2.0
   },
   {
     "source": "grocery",

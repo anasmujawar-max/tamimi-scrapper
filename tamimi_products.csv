@@ -1,43 +1,42 @@
 ﻿source,brand,name,price_sar
-grocery,Ksa,Green Pepper,4.25
-grocery,Ksa,Red Bell Pepper,7.98
-grocery,Ksa,Fresh cucumbers,4.48
-grocery,Ksa,Bell Pepper Yellow,7.98
-grocery,Ksa,Hot Chili Green,1.99
+grocery,Philippine,Banana,3.48
+grocery,Ksa,Potato,3.48
 grocery,Ksa,Tomato,4.98
+grocery,Ksa,Fresh cucumbers,4.48
+grocery,Spain,Seedless Mandarin,6.24
 grocery,Onions Red,250g,1.74
-grocery,Ksa,Pure Harvest Tomatoes On Vine,2.99
 grocery,Ksa,Squash Zucchini,5.98
-grocery,Spain,Broccoli,10.48
+grocery,Peru,Blueberry,12.95
+grocery,Ksa,Red Bell Pepper,7.98
+grocery,South Africa,Lemon,1.74
 grocery,Perfetto,Pasta Nocciola No. 210,6.75
 grocery,Goody,Light Meat Tuna In Sunflower Oil,9.95
 grocery,Perfetto,Pasta Spaghetti No. 220,6.75
 grocery,Goody,Light Meat Tuna In Brine,9.95
 grocery,Perfetto,Pasta Penne Lisce No. 211,6.75
 grocery,Egypt,Strawberry,6.95
-grocery,Peru,Blueberry,12.95
 grocery,Egypt,Sweet Potatoes Medium Size,4.48
 grocery,Al Youm,Chicken Breast Fillet,23.75
 grocery,Al Jouf,Olive Oil,21.95
-grocery,Kirkland Signature,Coconut Water,8.95
 grocery,Harvest,Coconut Water 100% Natural,19.95
-grocery,Organic Larder,Organic Black Chia Seeds,29.95
+grocery,Kirkland Signature,Coconut Water,8.95
+grocery,Tamimi Markets Since 1979,Saudi Organic Eggs,47.95
+grocery,Al Jouf,Organic Olive Oil,76.95
+grocery,Terra Delyssa,Organic Extra Virgin Olive,39.95
+grocery,Vibi,Margherita Pizza – Classic pizza wit…,16.95
 grocery,Kirkland Signature,Almond Milk,16.95
-grocery,Organic Larder,Organic Apple Cider Vinegar,22.95
-grocery,Simply 7,Lentil Chips With Sea Salt,15.95
-grocery,Simply 7,Jalapeno Lentil Chips,15.95
-grocery,Bragg,Organic Apple Cider Vinegar,44.95
-grocery,Simply 7,BBQ Quinoa Chips,15.95
+grocery,Vibi,Four Cheese Pizza – Pizza topped wit…,16.95
+grocery,Ben & Jerry,New York Super Fudge Chunk Ice Cream,39.95
 grocery,Pepsi,Zero Sugar,2.0
 grocery,Pepsi,Diet Can,1.5
 grocery,Pepsi,Strawberries Cream Soda Zero Sugar,2.5
-grocery,Pepsi,Black Zero Sugar Can Extra Fizz,2.5
 grocery,Pepsi,Cream Soda Zero Sugar,2.5
-grocery,Pepsi,Diet No Sugar,2.0
+grocery,Pepsi,Max Sugar Free Soda,4.0
+grocery,Pepsi,Diet Pet,4.0
 grocery,Pepsi,Minis Can,2.0
-grocery,Pepsi,Diet Can,2.5
 grocery,Pepsi,Pepsi Max,1.5
-grocery,Pepsi,Regular Can,2.5
+grocery,Pepsi,Black Zero Sugar Can Extra Fizz,2.5
+grocery,Pepsi,Regular Pet,5.0
 grocery,-,10,85.99
 grocery,Kirkland Signature,Peanut Butter Pretzels,95.95
 grocery,Al Kabeer,Shrimps Extra Large,61.75
@@ -45,19 +44,6 @@ grocery,Albayt,Creamy Rice,41.25
 grocery,Puck,Shredded Mozzarella Cheese Modified W…,51.95
 grocery,Lamb Weston,French Fries,42.95
 grocery,Puck,Shredded Mozzarella Cheese Modified With Vegetable Oil,51.95
-snacks,Philippine,Banana,3.48
-snacks,Ksa,Potato,3.48
-snacks,Spain,Seedless Mandarin,6.24
-snacks,South Africa,Lemon,1.74
-snacks,Tamimi Markets Since 1979,Saudi Organic Eggs,47.95
-snacks,Al Jouf,Organic Olive Oil,76.95
-snacks,Terra Delyssa,Organic Extra Virgin Olive,39.95
-snacks,Vibi,Margherita Pizza – Classic pizza wit…,16.95
-snacks,Bobmoos,Spicy Kimchi,49.95
-snacks,Vibi,Four Cheese Pizza – Pizza topped wit…,16.95
-snacks,Pepsi,Diet Pet,4.0
-snacks,Pepsi,Max Sugar Free Soda,4.0
-snacks,Pepsi,Diet Bottle,2.0
-tissues,Celsius,Sparkling Fuji Apple Pear Functional Ener…,13.95
-tissues,Mag Salt,Organic Sea Salt,8.95
-tissues,Arla,Organic Immune Milk Lactose Free Low Fat,15.95
+dishwash,Pepsi,Diet No Sugar,2.0
+dishwash,Pepsi,Diet Can,2.5
+dishwash,Pepsi,Regular Can,2.5

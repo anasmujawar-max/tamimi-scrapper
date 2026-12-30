@@ -247,26 +247,32 @@
   },
   {
     "source": "grocery",
-    "brand": "Doux",
-    "name": "Frozen Chicken",
-    "price_sar": 22.95
-  },
-  {
-    "source": "grocery",
     "brand": "Al Kabeer",
     "name": "Shrimps Extra Large",
     "price_sar": 61.75
   },
   {
     "source": "grocery",
-    "brand": "Doux",
-    "name": "Frozen Chicken",
-    "price_sar": 21.5
+    "brand": "Albayt",
+    "name": "Creamy Rice",
+    "price_sar": 41.25
   },
   {
     "source": "grocery",
-    "brand": "Almarai",
-    "name": "Pure Butter Ghee",
-    "price_sar": 62.5
+    "brand": "Puck",
+    "name": "Shredded Mozzarella Cheese Modified W…",
+    "price_sar": 51.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Lamb Weston",
+    "name": "French Fries",
+    "price_sar": 42.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Puck",
+    "name": "Shredded Mozzarella Cheese Modified With Vegetable Oil",
+    "price_sar": 51.95
   }
 ]

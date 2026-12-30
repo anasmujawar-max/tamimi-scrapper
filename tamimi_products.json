@@ -51,13 +51,13 @@
     "source": "grocery",
     "brand": "Ksa",
     "name": "Squash Zucchini",
-    "price_sar": 3.98
+    "price_sar": 5.98
   },
   {
     "source": "grocery",
-    "brand": "Egypt",
-    "name": "Sweet Potatoes Medium Size",
-    "price_sar": 4.48
+    "brand": "Spain",
+    "name": "Broccoli",
+    "price_sar": 10.48
   },
   {
     "source": "grocery",
@@ -103,15 +103,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Al Youm",
-    "name": "Chicken Breast Fillet",
-    "price_sar": 23.75
+    "brand": "Egypt",
+    "name": "Sweet Potatoes Medium Size",
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
-    "brand": "Brazil",
-    "name": "Beef Ground",
-    "price_sar": 12.49
+    "brand": "Al Youm",
+    "name": "Chicken Breast Fillet",
+    "price_sar": 23.75
   },
   {
     "source": "grocery",
@@ -121,15 +121,21 @@
   },
   {
     "source": "grocery",
+    "brand": "Kirkland Signature",
+    "name": "Coconut Water",
+    "price_sar": 8.95
+  },
+  {
+    "source": "grocery",
     "brand": "Harvest",
     "name": "Coconut Water 100% Natural",
     "price_sar": 19.95
   },
   {
     "source": "grocery",
-    "brand": "Kirkland Signature",
-    "name": "Coconut Water",
-    "price_sar": 8.95
+    "brand": "Organic Larder",
+    "name": "Organic Black Chia Seeds",
+    "price_sar": 29.95
   },
   {
     "source": "grocery",
@@ -140,8 +146,20 @@
   {
     "source": "grocery",
     "brand": "Organic Larder",
-    "name": "Organic Black Chia Seeds",
-    "price_sar": 29.95
+    "name": "Organic Apple Cider Vinegar",
+    "price_sar": 22.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Simply 7",
+    "name": "Lentil Chips With Sea Salt",
+    "price_sar": 15.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Simply 7",
+    "name": "Jalapeno Lentil Chips",
+    "price_sar": 15.95
   },
   {
     "source": "grocery",
@@ -152,26 +170,8 @@
   {
     "source": "grocery",
     "brand": "Simply 7",
-    "name": "Jalapeno Lentil Chips",
-    "price_sar": 15.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Simply 7",
     "name": "BBQ Quinoa Chips",
     "price_sar": 15.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Simply 7",
-    "name": "Lentil Chips With Sea Salt",
-    "price_sar": 15.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Organic Larder",
-    "name": "Organic Apple Cider Vinegar",
-    "price_sar": 22.95
   },
   {
     "source": "grocery",
@@ -182,14 +182,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Strawberries Cream Soda Zero Sugar",
-    "price_sar": 2.5
+    "name": "Diet Can",
+    "price_sar": 1.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 1.5
+    "name": "Strawberries Cream Soda Zero Sugar",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
@@ -212,14 +212,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 2.5
+    "name": "Minis Can",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Minis Can",
-    "price_sar": 2.0
+    "name": "Diet Can",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
@@ -274,5 +274,101 @@
     "brand": "Puck",
     "name": "Shredded Mozzarella Cheese Modified With Vegetable Oil",
     "price_sar": 51.95
+  },
+  {
+    "source": "snacks",
+    "brand": "Philippine",
+    "name": "Banana",
+    "price_sar": 3.48
+  },
+  {
+    "source": "snacks",
+    "brand": "Ksa",
+    "name": "Potato",
+    "price_sar": 3.48
+  },
+  {
+    "source": "snacks",
+    "brand": "Spain",
+    "name": "Seedless Mandarin",
+    "price_sar": 6.24
+  },
+  {
+    "source": "snacks",
+    "brand": "South Africa",
+    "name": "Lemon",
+    "price_sar": 1.74
+  },
+  {
+    "source": "snacks",
+    "brand": "Tamimi Markets Since 1979",
+    "name": "Saudi Organic Eggs",
+    "price_sar": 47.95
+  },
+  {
+    "source": "snacks",
+    "brand": "Al Jouf",
+    "name": "Organic Olive Oil",
+    "price_sar": 76.95
+  },
+  {
+    "source": "snacks",
+    "brand": "Terra Delyssa",
+    "name": "Organic Extra Virgin Olive",
+    "price_sar": 39.95
+  },
+  {
+    "source": "snacks",
+    "brand": "Vibi",
+    "name": "Margherita Pizza – Classic pizza wit…",
+    "price_sar": 16.95
+  },
+  {
+    "source": "snacks",
+    "brand": "Bobmoos",
+    "name": "Spicy Kimchi",
+    "price_sar": 49.95
+  },
+  {
+    "source": "snacks",
+    "brand": "Vibi",
+    "name": "Four Cheese Pizza – Pizza topped wit…",
+    "price_sar": 16.95
+  },
+  {
+    "source": "snacks",
+    "brand": "Pepsi",
+    "name": "Diet Pet",
+    "price_sar": 4.0
+  },
+  {
+    "source": "snacks",
+    "brand": "Pepsi",
+    "name": "Max Sugar Free Soda",
+    "price_sar": 4.0
+  },
+  {
+    "source": "snacks",
+    "brand": "Pepsi",
+    "name": "Diet Bottle",
+    "price_sar": 2.0
+  },
+  {
+    "source": "tissues",
+    "brand": "Celsius",
+    "name": "Sparkling Fuji Apple Pear Functional Ener…",
+    "price_sar": 13.95
+  },
+  {
+    "source": "tissues",
+    "brand": "Mag Salt",
+    "name": "Organic Sea Salt",
+    "price_sar": 8.95
+  },
+  {
+    "source": "tissues",
+    "brand": "Arla",
+    "name": "Organic Immune Milk Lactose Free Low Fat",
+    "price_sar": 15.95
   }
 ]

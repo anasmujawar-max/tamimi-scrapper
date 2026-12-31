@@ -3,7 +3,7 @@
     "source": "grocery",
     "brand": "Ksa",
     "name": "Green Pepper",
-    "price_sar": 4.25
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
@@ -45,7 +45,7 @@
     "source": "grocery",
     "brand": "Ksa",
     "name": "Pure Harvest Tomatoes On Vine",
-    "price_sar": 2.99
+    "price_sar": 3.24
   },
   {
     "source": "grocery",
@@ -91,21 +91,15 @@
   },
   {
     "source": "grocery",
+    "brand": "Tamimi Markets Since 1979",
+    "name": "Mineral Bottled Water",
+    "price_sar": 19.95
+  },
+  {
+    "source": "grocery",
     "brand": "Brazil",
     "name": "Beef Ground",
     "price_sar": 12.49
-  },
-  {
-    "source": "grocery",
-    "brand": "Nova",
-    "name": "Mineral Bottled Water",
-    "price_sar": 0.75
-  },
-  {
-    "source": "grocery",
-    "brand": "Spain",
-    "name": "Seedless Mandarin",
-    "price_sar": 6.24
   },
   {
     "source": "grocery",

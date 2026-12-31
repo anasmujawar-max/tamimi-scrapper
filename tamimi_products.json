@@ -55,9 +55,9 @@
   },
   {
     "source": "grocery",
-    "brand": "Spain",
-    "name": "Broccoli",
-    "price_sar": 10.48
+    "brand": "Egypt",
+    "name": "Sweet Potatoes Medium Size",
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
@@ -82,12 +82,6 @@
     "brand": "Peru",
     "name": "Blueberry",
     "price_sar": 12.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Egypt",
-    "name": "Sweet Potatoes Medium Size",
-    "price_sar": 4.48
   },
   {
     "source": "grocery",
@@ -206,13 +200,13 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet No Sugar",
+    "name": "Minis Can",
     "price_sar": 2.0
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Minis Can",
+    "name": "Diet No Sugar",
     "price_sar": 2.0
   },
   {

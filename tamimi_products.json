@@ -56,8 +56,8 @@
   {
     "source": "grocery",
     "brand": "Ksa",
-    "name": "Green Pepper",
-    "price_sar": 4.48
+    "name": "Red Bell Pepper",
+    "price_sar": 7.98
   },
   {
     "source": "grocery",
@@ -115,15 +115,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Oatly",
-    "name": "Barista Foamable Oat Drink",
-    "price_sar": 22.95
-  },
-  {
-    "source": "grocery",
     "brand": "Kirkland Signature",
     "name": "Coconut Water",
     "price_sar": 8.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Oatly",
+    "name": "Barista Foamable Oat Drink",
+    "price_sar": 22.95
   },
   {
     "source": "grocery",
@@ -194,14 +194,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 2.5
+    "name": "Minis Can",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Minis Can",
-    "price_sar": 2.0
+    "name": "Diet Can",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
@@ -214,6 +214,12 @@
     "brand": "Pepsi",
     "name": "Pepsi Max",
     "price_sar": 1.5
+  },
+  {
+    "source": "grocery",
+    "brand": "-",
+    "name": "10",
+    "price_sar": 85.99
   },
   {
     "source": "grocery",
@@ -250,11 +256,5 @@
     "brand": "Puck",
     "name": "Shredded Mozzarella Cheese Modified With Vegetable Oil",
     "price_sar": 51.95
-  },
-  {
-    "source": "candy",
-    "brand": "-",
-    "name": "10",
-    "price_sar": 85.99
   }
 ]

@@ -139,6 +139,18 @@
   },
   {
     "source": "grocery",
+    "brand": "Ojao",
+    "name": "Gluten Free Vermicelli",
+    "price_sar": 13.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Ojao",
+    "name": "Gluten Free Elbow Pasta",
+    "price_sar": 13.95
+  },
+  {
+    "source": "grocery",
     "brand": "Ben & Jerry",
     "name": "New York Super Fudge Chunk Ice Cream",
     "price_sar": 39.95
@@ -148,18 +160,6 @@
     "brand": "Oatly",
     "name": "Barista Foamable Oat Drink",
     "price_sar": 22.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Iqbar",
-    "name": "Chocolate Lovers Variety",
-    "price_sar": 13.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Nadec",
-    "name": "Virgin Olive Oil",
-    "price_sar": 69.95
   },
   {
     "source": "grocery",

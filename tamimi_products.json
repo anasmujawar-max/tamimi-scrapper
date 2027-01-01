@@ -67,15 +67,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Goody",
-    "name": "Light Meat Tuna In Brine",
-    "price_sar": 9.95
-  },
-  {
-    "source": "grocery",
     "brand": "Egypt",
     "name": "Strawberry",
     "price_sar": 6.95
+  },
+  {
+    "source": "grocery",
+    "brand": "Goody",
+    "name": "Light Meat Tuna In Brine",
+    "price_sar": 9.95
   },
   {
     "source": "grocery",
@@ -85,15 +85,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Al Youm",
-    "name": "Chicken Breast Fillet",
-    "price_sar": 23.75
+    "brand": "Saudia",
+    "name": "Tomato Paste",
+    "price_sar": 14.25
   },
   {
     "source": "grocery",
-    "brand": "Tamimi Markets Since 1979",
+    "brand": "Nova",
     "name": "Mineral Bottled Water",
-    "price_sar": 19.95
+    "price_sar": 0.75
   },
   {
     "source": "grocery",

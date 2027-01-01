@@ -31,21 +31,15 @@
   },
   {
     "source": "grocery",
-    "brand": "Onions Red",
-    "name": "250g",
-    "price_sar": 1.74
-  },
-  {
-    "source": "grocery",
     "brand": "Spain",
     "name": "Seedless Mandarin",
     "price_sar": 6.24
   },
   {
     "source": "grocery",
-    "brand": "Ksa",
-    "name": "Red Bell Pepper",
-    "price_sar": 7.98
+    "brand": "Onions Red",
+    "name": "250g",
+    "price_sar": 1.74
   },
   {
     "source": "grocery",
@@ -55,9 +49,15 @@
   },
   {
     "source": "grocery",
+    "brand": "Egypt",
+    "name": "Sweet Potatoes Medium Size",
+    "price_sar": 4.48
+  },
+  {
+    "source": "grocery",
     "brand": "Ksa",
-    "name": "Squash Zucchini",
-    "price_sar": 5.98
+    "name": "Green Pepper",
+    "price_sar": 4.48
   },
   {
     "source": "grocery",
@@ -76,12 +76,6 @@
     "brand": "Goody",
     "name": "Light Meat Tuna In Brine",
     "price_sar": 9.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Egypt",
-    "name": "Sweet Potatoes Medium Size",
-    "price_sar": 4.48
   },
   {
     "source": "grocery",
@@ -121,6 +115,12 @@
   },
   {
     "source": "grocery",
+    "brand": "Oatly",
+    "name": "Barista Foamable Oat Drink",
+    "price_sar": 22.95
+  },
+  {
+    "source": "grocery",
     "brand": "Kirkland Signature",
     "name": "Coconut Water",
     "price_sar": 8.95
@@ -139,27 +139,21 @@
   },
   {
     "source": "grocery",
-    "brand": "Ojao",
-    "name": "Gluten Free Vermicelli",
-    "price_sar": 13.95
+    "brand": "Nadec",
+    "name": "Virgin Olive Oil",
+    "price_sar": 69.95
   },
   {
     "source": "grocery",
-    "brand": "Ojao",
-    "name": "Gluten Free Elbow Pasta",
-    "price_sar": 13.95
+    "brand": "Bobmoos",
+    "name": "Spicy Kimchi",
+    "price_sar": 49.95
   },
   {
     "source": "grocery",
-    "brand": "Ben & Jerry",
-    "name": "New York Super Fudge Chunk Ice Cream",
+    "brand": "Terra Delyssa",
+    "name": "Organic Extra Virgin Olive",
     "price_sar": 39.95
-  },
-  {
-    "source": "grocery",
-    "brand": "Oatly",
-    "name": "Barista Foamable Oat Drink",
-    "price_sar": 22.95
   },
   {
     "source": "grocery",
@@ -182,14 +176,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Max Sugar Free Soda",
-    "price_sar": 4.0
+    "name": "Cream Soda Zero Sugar",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Cream Soda Zero Sugar",
-    "price_sar": 2.5
+    "name": "Max Sugar Free Soda",
+    "price_sar": 4.0
   },
   {
     "source": "grocery",
@@ -200,14 +194,14 @@
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Minis Can",
-    "price_sar": 2.0
+    "name": "Diet Can",
+    "price_sar": 2.5
   },
   {
     "source": "grocery",
     "brand": "Pepsi",
-    "name": "Diet Can",
-    "price_sar": 2.5
+    "name": "Minis Can",
+    "price_sar": 2.0
   },
   {
     "source": "grocery",
@@ -220,12 +214,6 @@
     "brand": "Pepsi",
     "name": "Pepsi Max",
     "price_sar": 1.5
-  },
-  {
-    "source": "grocery",
-    "brand": "-",
-    "name": "10",
-    "price_sar": 85.99
   },
   {
     "source": "grocery",
@@ -262,5 +250,11 @@
     "brand": "Puck",
     "name": "Shredded Mozzarella Cheese Modified With Vegetable Oil",
     "price_sar": 51.95
+  },
+  {
+    "source": "candy",
+    "brand": "-",
+    "name": "10",
+    "price_sar": 85.99
   }
 ]
